@@ -9,7 +9,7 @@ import csv
 
 # Create your views here.
 def homeview(request):
-    return render(request,"app/home.html")
+    return render(request,"app/index.html")
 
 
 @login_required
